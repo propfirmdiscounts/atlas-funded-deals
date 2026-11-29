@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 13520,
+    "title": "45% Off Evaluation Accounts This Black Friday",
+    "offer_type": "coupon",
+    "discount_value": "45%",
+    "scope": [
+      "Evaluations, With 2X Cashback"
+    ],
+    "date_published": "2026-11-29",
+    "date_exp": "2026-11-29",
+    "event": "Black Friday",
+    "last_verified": "2026-11-29",
+    "post_url": "https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-friday-45-off-evaluations/",
+    "prop_firm": "Atlas Funded",
+    "prop_firm_slug": "atlas-funded",
+    "standing_code": "PFD",
+    "standing_discount": "50%",
+    "activation_link": "https://propfirmdiscount.com/go/atlasfunded",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/atlas-funded/"
+  },
+  {
     "deal_id": 13503,
     "title": "55% Off Evaluations In 48 Hours",
     "offer_type": "coupon",
