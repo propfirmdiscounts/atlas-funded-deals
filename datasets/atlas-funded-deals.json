@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 13623,
+    "title": "Evaluations at 40% Off in the December Deal",
+    "offer_type": "coupon",
+    "discount_value": "40%",
+    "scope": [
+      "Evaluations"
+    ],
+    "date_published": "2026-12-06",
+    "date_exp": "2026-12-12",
+    "event": null,
+    "last_verified": "2026-12-06",
+    "post_url": "https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-40-off-evaluations-december/",
+    "prop_firm": "Atlas Funded",
+    "prop_firm_slug": "atlas-funded",
+    "standing_code": "PFD",
+    "standing_discount": "50%",
+    "activation_link": "https://propfirmdiscount.com/go/atlasfunded",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/atlas-funded/"
+  },
+  {
     "deal_id": 13535,
     "title": "45% Off Evaluations This Cyber Week",
     "offer_type": "coupon",
