@@ -23,7 +23,7 @@ As of December 2026, the verified Atlas Funded discount code is PFD — 50% OFF,
 ## Latest Atlas Funded deal: Evaluations at 40% Off in the December Deal
 
 - Published: 2026-12-06
-- Offer ends: 2026-12-12
+- Offer ends: 2026-12-12 (ended)
 - Offer: 40% off
 - Scope: Evaluations
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
@@ -41,7 +41,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Atlas Funded deal?**
 
-**Evaluations at 40% Off in the December Deal** — published 2026-12-06. Offer ends: 2026-12-12. The offer is 40% off.
+**Evaluations at 40% Off in the December Deal** — published 2026-12-06. Offer ends: 2026-12-12 (ended). The offer is 40% off.
 
 ---
 
@@ -53,7 +53,7 @@ Total deals tracked: **48**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-06 | Atlas Funded: Evaluations at 40% Off in the December Deal | 40% off | 2026-12-12 | — | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-40-off-evaluations-december/) |
+| 2026-12-06 | Atlas Funded: Evaluations at 40% Off in the December Deal | 40% off | 2026-12-12 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-40-off-evaluations-december/) |
 | 2026-11-30 | Atlas Funded: 45% Off Evaluations This Cyber Week | 45% off | 2026-12-04 (ended) | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-cyber-week-45-off-evaluations/) |
 | 2026-11-29 | Atlas Funded: 45% Off Evaluation Accounts This Black Friday | 45% off | 2026-11-29 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-friday-45-off-evaluations/) |
 | 2026-11-27 | Atlas Funded: 55% Off Evaluations In 48 Hours | 55% off | 2026-11-28 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-black-friday-55-off-evaluations/) |
