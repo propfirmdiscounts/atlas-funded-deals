@@ -12,7 +12,7 @@ As of December 2026, the verified Atlas Funded discount code is PFD — 50% OFF,
 - Code: PFD
 - Discount: 50% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-06
+- Last deal published: 2026-12-15
 - Trustpilot: [3.9/5 (2516 reviews)](https://www.trustpilot.com/review/atlasfunded.com)
 - GitHub repository: [Atlas Funded Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/atlas-funded-deals)
 - Activate: [Activate Atlas Funded Discount Code](https://propfirmdiscount.com/go/atlasfunded)
