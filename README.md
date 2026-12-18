@@ -2,10 +2,7 @@
 
 As of December 2026, the verified Atlas Funded discount code is PFD — 50% OFF, which can be applied on the checkout page anytime. The newest is "Every Evaluation At 40% Off".
 
-> At Atlas Funded, we provide a platform where skilled, disciplined traders can transform talent into long-term opportunity. Our mission is simple: to fund the next generation of smart, strategic traders — and to do it with transparency, accountability, and real support.
-> We believe trading success isn’t just about strategy — it’s about access. That’s why we offer capital to traders who prove they can manage risk, maintain consistency, and perform under pressure. Whether you're a short-term scalper or a swing trader with a long view, Atlas Funded gives you the structure to grow and the capital to scale.
-> Our programs are designed with real traders in mind — no gimmicks, no hidden rules, just a clear path to payouts and progression. From our fair challenge models to fast scaling plans, we’re here to reward performance, not perfection.
-> Join a global community of focused, funded traders who are rewriting what’s possible. With Atlas Funded behind you, you’re not just taking trades — you're building a future.
+> Spanning Forex/CFD and futures, Atlas Funded is profiled here with company information, contact details and trader reviews, then official regular fees by market, account type and size. Instant, Access, one-step and two-step evaluations cover the CFD side, while Atlas Standard, Apex, Daily and Direct routes serve futures traders, each with profit target, drawdown, consistency and payout rules to check against the entry fee. Current deals and discount codes are listed on the separate Atlas Funded deals page.
 >
 > — Atlas Funded, in its own description on [its Trustpilot profile](https://www.trustpilot.com/review/atlasfunded.com)
 
