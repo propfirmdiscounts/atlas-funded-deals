@@ -1,5 +1,65 @@
 [
   {
+    "deal_id": 14282,
+    "title": "New Era Free Pack, $10 Credit",
+    "offer_type": "deal",
+    "discount_value": "Free Pack + $10",
+    "scope": [
+      "Sign-Up Bonus, Spend Over $10, Atlas Balance, Atlas Packs"
+    ],
+    "date_published": "2026-12-28",
+    "date_exp": "Limited time",
+    "event": null,
+    "last_verified": "2026-12-28",
+    "post_url": "https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-new-era-sign-up-bonus-free-pack-10-credit/",
+    "prop_firm": "Atlas Funded",
+    "prop_firm_slug": "atlas-funded",
+    "standing_code": "PFD",
+    "standing_discount": "50%",
+    "activation_link": "https://propfirmdiscount.com/go/atlasfunded",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/atlas-funded/"
+  },
+  {
+    "deal_id": 14281,
+    "title": "First Purchase, 50% Off Entry",
+    "offer_type": "coupon",
+    "discount_value": "50%",
+    "scope": [
+      "First Purchase"
+    ],
+    "date_published": "2026-12-28",
+    "date_exp": "Limited time",
+    "event": null,
+    "last_verified": "2026-12-28",
+    "post_url": "https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-50-off-first-purchase/",
+    "prop_firm": "Atlas Funded",
+    "prop_firm_slug": "atlas-funded",
+    "standing_code": "PFD",
+    "standing_discount": "50%",
+    "activation_link": "https://propfirmdiscount.com/go/atlasfunded",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/atlas-funded/"
+  },
+  {
+    "deal_id": 14280,
+    "title": "New Year, 45% Off Evaluations",
+    "offer_type": "coupon",
+    "discount_value": "45%",
+    "scope": [
+      "Evaluations, 100K And 200K 2-Step Examples Stated, 125% Fee Back When Passing"
+    ],
+    "date_published": "2026-12-28",
+    "date_exp": "Limited time",
+    "event": "New Year's Eve",
+    "last_verified": "2026-12-28",
+    "post_url": "https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-new-year-45-off-evaluations/",
+    "prop_firm": "Atlas Funded",
+    "prop_firm_slug": "atlas-funded",
+    "standing_code": "PFD",
+    "standing_discount": "50%",
+    "activation_link": "https://propfirmdiscount.com/go/atlasfunded",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/atlas-funded/"
+  },
+  {
     "deal_id": 14241,
     "title": "Boxing Day Evaluations at 45% Off",
     "offer_type": "coupon",
