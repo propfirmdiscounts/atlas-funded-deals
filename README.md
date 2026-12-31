@@ -1,6 +1,6 @@
 # Atlas Funded Discount Code, Deals History & Dataset
 
-As of December 2026, the verified Atlas Funded discount code is PFD — 50% OFF, which can be applied on the checkout page anytime. The newest is "New Era Free Pack, $10 Credit".
+As of December 2026, the verified Atlas Funded discount code is PFD — 50% OFF, which can be applied on the checkout page anytime. The newest is "45% Off Instant Zero Accounts for New Year 2027".
 
 > At Atlas Funded, we provide a platform where skilled, disciplined traders can transform talent into long-term opportunity. Our mission is simple: to fund the next generation of smart, strategic traders — and to do it with transparency, accountability, and real support.
 > We believe trading success isn’t just about strategy — it’s about access. That’s why we offer capital to traders who prove they can manage risk, maintain consistency, and perform under pressure. Whether you're a short-term scalper or a swing trader with a long view, Atlas Funded gives you the structure to grow and the capital to scale.
@@ -12,7 +12,7 @@ As of December 2026, the verified Atlas Funded discount code is PFD — 50% OFF,
 - Code: PFD
 - Discount: 50% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-28
+- Last deal published: 2026-12-31
 - Trustpilot: [3.8/5 (2610 reviews)](https://www.trustpilot.com/review/atlasfunded.com)
 - GitHub repository: [Atlas Funded Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/atlas-funded-deals)
 - Activate: [Activate Atlas Funded Discount Code](https://propfirmdiscount.com/go/atlasfunded)
@@ -20,14 +20,15 @@ As of December 2026, the verified Atlas Funded discount code is PFD — 50% OFF,
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [Atlas Funded API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest Atlas Funded deal: New Era Free Pack, $10 Credit
+## Latest Atlas Funded deal: 45% Off Instant Zero Accounts for New Year 2027
 
-- Published: 2026-12-28
-- Offer ends: Limited time
-- Offer: Free Pack + $10
-- Scope: Sign-Up Bonus, Spend Over $10, Atlas Balance, Atlas Packs
+- Published: 2026-12-31
+- Offer ends: 2027-01-03
+- Offer: 45% off
+- Event: New Year's Eve
+- Scope: Instant Zero Accounts, $5K, $10K, $25K, $50K, $100K, $200K, Atlas Access Excluded
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [Atlas Funded Deal Page](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-new-era-sign-up-bonus-free-pack-10-credit/)
+- Deal page: [Atlas Funded Deal Page](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-new-year-2027-45-off-instant-zero/)
 
 ## Atlas Funded Discount Code & Deals History FAQ
 
@@ -41,18 +42,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Atlas Funded deal?**
 
-**New Era Free Pack, $10 Credit** — published 2026-12-28. Offer ends: Limited time. The offer is Free Pack + $10.
+**45% Off Instant Zero Accounts for New Year 2027** — published 2026-12-31. Offer ends: 2027-01-03. The offer is 45% off.
 
 ---
 
 ## Atlas Funded Deals History
 
-Total deals tracked: **54**
+Total deals tracked: **55**
 
-### 2026 (29 deals)
+### 2026 (30 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-31 | Atlas Funded: 45% Off Instant Zero Accounts for New Year 2027 | 45% off | 2027-01-03 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-new-year-2027-45-off-instant-zero/) |
 | 2026-12-28 | Atlas Funded: New Era Free Pack, $10 Credit | Free Pack + $10 | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-new-era-sign-up-bonus-free-pack-10-credit/) |
 | 2026-12-28 | Atlas Funded: First Purchase, 50% Off Entry | 50% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-50-off-first-purchase/) |
 | 2026-12-28 | Atlas Funded: New Year, 45% Off Evaluations | 45% off | Limited time | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/atlas-funded/atlas-funded-new-year-45-off-evaluations/) |
